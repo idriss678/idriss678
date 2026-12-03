@@ -15,7 +15,7 @@
 
 > [!IMPORTANT]
 > **🎯 En recherche**
-> - **Stage de 4 à 6 mois à partir de mai 2027** en développement, data ou IA — idéalement à **Montréal / Québec** 🇨🇦 (admissible au permis Stage coop international), ou en France 🇫🇷
+> - **Stage de 4 à 6 mois à partir de mai 2027** en développement, data ou IA
 > - **Alternance d'un an à partir de septembre 2027**
 >
 > 📩 idriss.abdellaoui0701@gmail.com
